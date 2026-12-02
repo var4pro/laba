@@ -1,0 +1,36 @@
+# Каталоги сборки CMake / Ninja / GCC / Clang
+build/
+build-*/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+Testing/
+compile_commands.json
+
+# Артефакты компиляции, модулей C++23 и дампов ассемблера
+*.o
+*.obj
+*.a
+*.so
+*.pcm
+*.bmi
+*.gcm
+*.s
+*.ii
+*.d
+gcm.cache/
+
+# Результаты запусков и эталонных прогонов
+out/
+reference_run/
+reference_matrix.txt
+reference_heatmap.ppm
+*.ppm
+
+# Кэши IDE и инструментов
+.cache/
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
